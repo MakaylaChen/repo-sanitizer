@@ -1,0 +1,13 @@
+{
+  "name": "repo-sanitizer",
+  "version": "0.1.0",
+  "description": "Check a local Git snapshot and export selected text files for manual review.",
+  "private": true,
+  "type": "module",
+  "bin": { "repo-sanitizer": "./bin/cli.mjs" },
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node example/demo.mjs"
+  }
+}

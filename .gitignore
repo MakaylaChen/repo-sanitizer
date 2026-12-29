@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+.env*
+*.log
+*.tgz
+*.private
+report.json
+preview/
+.partial/
+coverage/
